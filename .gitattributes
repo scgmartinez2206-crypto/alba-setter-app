@@ -1,0 +1,22 @@
+# Normalizar line endings
+* text=auto
+
+# Scripts
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Node
+*.js text eol=lf
+*.json text eol=lf
+
+# Documentación
+*.md text eol=lf
+
+# Archivos binarios
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
